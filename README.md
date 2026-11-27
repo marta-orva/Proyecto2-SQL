@@ -16,7 +16,7 @@ Este repositorio contiene la resolución de 63 ejercicios prácticos de SQL sobr
 
 ## Estructura del repositorio
 
-* `*.sql`: Script completo con las 63 consultas numeradas y comentadas.
+* `proyectoSQL.sql`: Script completo con las 63 consultas numeradas y comentadas.
 * `README.md`: Documentación descriptiva del proyecto.
 
 ## Autor
